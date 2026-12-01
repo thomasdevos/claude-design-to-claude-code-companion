@@ -5,3 +5,5 @@ Ashworth Desk is a fictional 20-person internal helpdesk. Chapter 1 opens this w
 Use Node 22 and npm. From this directory run `npm ci`, `npm test` and `npm run build`. Run `npm run dev` to open the app at the local address printed by Vite. The navigation links open Service status, Inbox and Settings. Follow an inbox subject to its ticket, or open `#ticket/AD-104` directly. Reply text stays in the mounted ticket draft. The example uses in-memory fixtures and has no authentication.
 
 The sample data lives in `src/data/desk.ts`. The status and inbox screens also accept replacement data and a failure flag for tests. Shared components live in `src/design-system/index.tsx` and their tokens in `src/design-system/tokens.css`. The screen files and tests are the worked answers. Readers implementing their own version can compare it with those files after each review.
+
+Read `CLAUDE.md` for the desk's design system rules and use the `design-system-check` skill to review a screen. From this directory, run `npm test -- src/design-system/tokens.test.ts` to find literal colours and radius values in the app's styles and components.
