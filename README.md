@@ -27,7 +27,7 @@ npm run dev
 
 ## Licence
 
-See `LICENSE-DECISION.md`. Until a licence file is added, the code is visible here but no licence to reuse it has been granted.
+MIT licence. See `LICENSE`. The licence covers the code in this repository. It does not cover the book text, cover or figures.
 
 ## Disclaimer
 
