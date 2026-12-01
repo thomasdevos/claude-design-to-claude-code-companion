@@ -1,0 +1,21 @@
+:root {
+  --canvas: #f3f4ef;
+  --surface: #ffffff;
+  --ink: #182d29;
+  --muted: #465c56;
+  --line: #c2cec6;
+  --accent: #194d42;
+  --positive-bg: #dfefe5;
+  --positive-ink: #175336;
+  --warning-bg: #ffebbb;
+  --warning-ink: #634409;
+  --outage-bg: #fbe0dc;
+  --outage-ink: #792c28;
+  --space-1: 0.375rem;
+  --space-2: 0.75rem;
+  --space-3: 1.25rem;
+  --space-4: 2rem;
+  --radius: 0.5rem;
+  --body-font: 'Helvetica Neue', Arial, sans-serif;
+  --heading-font: Georgia, serif;
+}
